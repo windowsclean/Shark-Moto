@@ -1,8 +1,8 @@
 # Shark Mini
 
 Minimal two-button Shizuku wrapper around the Shark-Neo `6.6.127` plant
-(`lib/arm64-v8a/libk66127.so`), focused on and verified on the **iQOO I2405**
-running **Android 17 (SDK 37)** with kernel
+(`lib/arm64-v8a/libk66127.so`), focused on and verified on the **iQOO Neo 10
+(Indian version, model I2405)** running **Android 17 (SDK 37)** with kernel
 `6.6.127-android15-8-g9219fdbf541a-ab16467006-4k`. Kept as an independent app
 (`com.shark.mini`) inside a fork of
 [CYB3R0ID694/Shark-Moto](https://github.com/CYB3R0ID694/Shark-Moto).
@@ -11,7 +11,7 @@ running **Android 17 (SDK 37)** with kernel
 
 | Field | Value |
 | --- | --- |
-| Device | iQOO I2405 (vivo) |
+| Device | iQOO Neo 10 (Indian version) — model `I2405` (vivo) |
 | Android | 17 / SDK 37 |
 | Build | `PD2453DF_EX_A_17.2.11.5.W30` |
 | Kernel (`uname -r`) | `6.6.127-android15-8-g9219fdbf541a-ab16467006-4k` |
@@ -20,7 +20,7 @@ running **Android 17 (SDK 37)** with kernel
 
 ## Download
 
-**The APK is in GitHub Releases:** [Shark Mini v1.1 — iQOO I2405](https://github.com/windowsclean/Shark-Moto/releases/tag/v1.1)
+**The APK is in GitHub Releases:** [Shark Mini v1.1 — iQOO Neo 10 (Indian version, I2405)](https://github.com/windowsclean/Shark-Moto/releases/tag/v1.1)
 (`SharkMini-v1.1.apk`, sha256 `d88230904c2fd04232e67f4c9b2e5e2515cabd1cfa9c188e82187930a1be34ef`).
 A copy is also kept at `releases/SharkMini-v1.1.apk` in this directory.
 
@@ -81,7 +81,7 @@ sh build.sh
 ```
 
 A prebuilt, signed debug APK is published in GitHub Releases:
-[Shark Mini v1.1 — iQOO I2405](https://github.com/windowsclean/Shark-Moto/releases/tag/v1.1).
+[Shark Mini v1.1 — iQOO Neo 10 (Indian version, I2405)](https://github.com/windowsclean/Shark-Moto/releases/tag/v1.1).
 A mirror copy is kept at `releases/SharkMini-v1.1.apk` (sha256
 `d88230904c2fd04232e67f4c9b2e5e2515cabd1cfa9c188e82187930a1be34ef`).
 

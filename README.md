@@ -16,13 +16,13 @@
 
 ---
 
-## 📱 Fork focus: Shark Mini for iQOO I2405 (Android 17, kernel 6.6.127)
+## 📱 Fork focus: Shark Mini for iQOO Neo 10 (Indian version, I2405) — Android 17, kernel 6.6.127
 
 This fork adds **[Shark Mini](sharkmini/)** — a minimal two-button Shizuku wrapper around the Shark-Neo `6.6.127` plant, focused on and verified on:
 
 | Field | Value |
 | --- | --- |
-| **Device** | iQOO I2405 (vivo) |
+| **Device** | iQOO Neo 10 (Indian version) — model `I2405` (vivo) |
 | **Android** | Android 17 (SDK 37), build `PD2453DF_EX_A_17.2.11.5.W30` |
 | **Kernel** (`uname -r`) | `6.6.127-android15-8-g9219fdbf541a-ab16467006-4k` |
 | **Root manager** | FinaSU (`me.yuki.fina`) |
