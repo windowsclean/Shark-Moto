@@ -14,6 +14,24 @@
 
 <p align="center"><b>English</b> | <a href="README.zh-CN.md">简体中文</a> | <a href="docs/GUIDE.md"><b>📖 Beginner's Guide</b></a></p>
 
+---
+
+## 📱 Fork focus: Shark Mini for iQOO I2405 (Android 17, kernel 6.6.127)
+
+This fork adds **[Shark Mini](sharkmini/)** — a minimal two-button Shizuku wrapper around the Shark-Neo `6.6.127` plant, focused on and verified on:
+
+| Field | Value |
+| --- | --- |
+| **Device** | iQOO I2405 (vivo) |
+| **Android** | Android 17 (SDK 37), build `PD2453DF_EX_A_17.2.11.5.W30` |
+| **Kernel** (`uname -r`) | `6.6.127-android15-8-g9219fdbf541a-ab16467006-4k` |
+| **Root manager** | FinaSU (`me.yuki.fina`) |
+
+**➡️ Download the APK from [Releases](https://github.com/windowsclean/Shark-Moto/releases/latest)** (`SharkMini-v1.1.apk`).
+The APK is attached to the latest GitHub Release and mirrored at `sharkmini/releases/SharkMini-v1.1.apk`. See [`sharkmini/README.md`](sharkmini/README.md) for usage, build steps, and safety notes.
+
+---
+
 Shark supports OnePlus, OPPO, Realme, iQOO, and Motorola devices without requiring an unlocked bootloader — you only need `adb shell` to get started. The app drives an on-device kernel exploit via Stellar or Shizuku to gain temporary kernel privileges, loads the LKM for your chosen root manager, and sets up a working KernelSU, KernelSU-Next, BakaSU, SukiSU Ultra, or FinaSU root environment.
 
 ## Screenshots
