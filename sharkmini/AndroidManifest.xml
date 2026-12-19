@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.shark.mini"
+    android:versionCode="2"
+    android:versionName="1.1">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="33" />
+
+    <!-- Required: Shizuku server only pushes its binder to apps whose requested
+         permissions include this (see Shizuku BinderSender.sendBinder). -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
+    <!-- Android 11+ package visibility: without this Shizuku is invisible -->
+    <queries>
+        <package android:name="moe.shizuku.privileged.api" />
+        <package android:name="me.yuki.fina" />
+    </queries>
+
+    <application
+        android:label="Shark Mini"
+        android:allowBackup="false"
+        android:extractNativeLibs="true">
+
+        <activity
+            android:name="com.shark.mini.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- required for Shizuku permission result callbacks -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="com.shark.mini.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    </application>
+</manifest>
